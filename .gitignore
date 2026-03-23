@@ -1,0 +1,18 @@
+# Logs
+logs
+*.log
+
+# Dependency directories
+node_modules/
+
+# Stores VS Code state extensions can use
+.vscode
+
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+.agents/
+.git/
