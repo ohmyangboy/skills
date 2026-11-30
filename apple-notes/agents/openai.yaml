@@ -1,6 +1,0 @@
-interface:
-  display_name: "Apple 备忘录"
-  short_description: "通过 Mac 原生脚本读取、写入 Apple 备忘录，保留分类和附件"
-  default_prompt: "使用 $apple-notes 按我的要求读取或写入 Apple 备忘录。"
-policy:
-  allow_implicit_invocation: true
