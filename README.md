@@ -5,3 +5,4 @@ npx skills add ohmyangboy/skills
 | Skill | 说明 | 触发 |
 | --- | --- | --- |
 | [easein](./easein/SKILL.md) | 用 8 岁小孩能懂的方式解释一个概念或本次对话的行为，文字简短并配 Markdown / ASCII 图表 | `/easein <问题>` |
+| [apple-notes](./apple-notes/SKILL.md) | 通过 Mac 原生脚本读写 Apple 备忘录，备份并保护附件和复杂正文 | 要求读取、写入或整理 Apple 备忘录 |
